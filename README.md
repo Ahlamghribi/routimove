@@ -18,25 +18,6 @@ The dashboard provides insights into **bus operations, alerts, reports, savings,
 - ⚙️ **Settings Section** – Customizable sidebar navigation  
 - 🏢 **Company Profile Widget** – Example with Air Algérie  
 
----
-
-## 📸 Preview
-> Example UI Preview (replace with your screenshot):  
-![Dashboard Preview](public/image.png)
-
----
-
-## 📂 Project Structure
-```
-routimove/
-├── pages/              # Next.js pages
-│   ├── index.js        # Main entry (Dashboard)
-│   └── _app.js         # Global config
-├── public/             # Static assets (logos, images)
-├── components/         # Future reusable components
-├── styles/             # Tailwind & global styles
-└── README.md
-```
 
 ---
 
@@ -72,20 +53,6 @@ You can deploy the project easily with **Vercel (recommended)**:
 npm run build
 ```
 Then connect your GitHub repo to [Vercel](https://vercel.com/) → it will auto-deploy 🚀.
-
----
-
-## 🤝 Contributing
-1. Fork the repository  
-2. Create your feature branch (`git checkout -b feature/amazing-feature`)  
-3. Commit your changes (`git commit -m 'Add amazing feature'`)  
-4. Push to the branch (`git push origin feature/amazing-feature`)  
-5. Open a Pull Request  
-
----
-
-## 📜 License
-Distributed under the **MIT License**. See [LICENSE](LICENSE) for more information.
 
 ---
 
