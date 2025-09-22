@@ -1,40 +1,99 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
+# 🚍 Routimove Dashboard
 
-## Getting Started
+[![Next.js](https://img.shields.io/badge/Next.js-14-black?logo=next.js)](https://nextjs.org/)  
+[![React](https://img.shields.io/badge/React-18-blue?logo=react)](https://react.dev/)  
+[![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3.0-38B2AC?logo=tailwind-css)](https://tailwindcss.com/)  
+[![License](https://img.shields.io/badge/license-MIT-green)](#license)
 
-First, run the development server:
+A modern **transport management dashboard** built with **Next.js, React, Tailwind CSS**, and **Lucide Icons**.  
+The dashboard provides insights into **bus operations, alerts, reports, savings, punctuality**, and **operational costs** in a clean UI.
 
+---
+
+## ✨ Features
+
+- 📊 **Dashboard Overview** – KPIs for tracked hours, saved hours, punctuality  
+- 🚌 **Bus Position Tracking** – Manage transport efficiency  
+- 🔔 **Alerts & Reports** – Stay informed in real time  
+- 💰 **Savings & Costs Graphs** – Visual insights into operational expenses  
+- ⚙️ **Settings Section** – Customizable sidebar navigation  
+- 🏢 **Company Profile Widget** – Example with Air Algérie  
+
+---
+
+## 📸 Preview
+
+> Example UI Preview (replace with your screenshot):
+
+![Dashboard Preview](public/image.png)
+
+---
+
+## 📂 Project Structure
+
+routimove/
+├── pages/ # Next.js pages
+│ ├── index.js # Main entry (Dashboard)
+│ └── _app.js # Global config
+├── public/ # Static assets (logos, images)
+├── components/ # Future reusable components
+├── styles/ # Tailwind & global styles
+└── README.md
+
+yaml
+Copier le code
+
+---
+
+## 🚀 Getting Started
+
+### 1️⃣ Clone the repo
 ```bash
+git clone https://github.com/Ahlamghribi/routimove.git
+cd routimove
+2️⃣ Install dependencies
+bash
+Copier le code
+npm install
+3️⃣ Run the development server
+bash
+Copier le code
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+👉 Open http://localhost:3000 in your browser.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+🛠️ Tech Stack
+Next.js 14 – React Framework
 
-You can start editing the page by modifying `pages/index.js`. The page auto-updates as you edit the file.
+React 18 – UI Library
 
-[API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.js`.
+Tailwind CSS – Styling Framework
 
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) instead of React pages.
+Lucide React – Beautiful SVG Icons
 
-This project uses [`next/font`](https://nextjs.org/docs/pages/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+📦 Deployment
+You can deploy the project easily with Vercel (recommended):
 
-## Learn More
+bash
+Copier le code
+npm run build
+Then connect your GitHub repo to Vercel → it will auto-deploy 🚀.
 
-To learn more about Next.js, take a look at the following resources:
+🤝 Contributing
+Fork the repository
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn-pages-router) - an interactive Next.js tutorial.
+Create your feature branch (git checkout -b feature/amazing-feature)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Commit your changes (git commit -m 'Add amazing feature')
 
-## Deploy on Vercel
+Push to the branch (git push origin feature/amazing-feature)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Open a Pull Request
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/pages/building-your-application/deploying) for more details.
+📜 License
+Distributed under the MIT License. See LICENSE for more information.
+
+👩‍💻 Author
+Made with ❤️ by Ahlam Ghribi
+
+yaml
+Copier le code
