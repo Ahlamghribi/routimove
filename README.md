@@ -11,7 +11,6 @@ The dashboard provides insights into **bus operations, alerts, reports, savings,
 ---
 
 ## ✨ Features
-
 - 📊 **Dashboard Overview** – KPIs for tracked hours, saved hours, punctuality  
 - 🚌 **Bus Position Tracking** – Manage transport efficiency  
 - 🔔 **Alerts & Reports** – Stay informed in real time  
@@ -22,78 +21,73 @@ The dashboard provides insights into **bus operations, alerts, reports, savings,
 ---
 
 ## 📸 Preview
-
-> Example UI Preview (replace with your screenshot):
-
+> Example UI Preview (replace with your screenshot):  
 ![Dashboard Preview](public/image.png)
 
 ---
 
 ## 📂 Project Structure
-
+```
 routimove/
-├── pages/ # Next.js pages
-│ ├── index.js # Main entry (Dashboard)
-│ └── _app.js # Global config
-├── public/ # Static assets (logos, images)
-├── components/ # Future reusable components
-├── styles/ # Tailwind & global styles
+├── pages/              # Next.js pages
+│   ├── index.js        # Main entry (Dashboard)
+│   └── _app.js         # Global config
+├── public/             # Static assets (logos, images)
+├── components/         # Future reusable components
+├── styles/             # Tailwind & global styles
 └── README.md
-
-yaml
-Copier le code
+```
 
 ---
 
 ## 🚀 Getting Started
-
 ### 1️⃣ Clone the repo
 ```bash
 git clone https://github.com/Ahlamghribi/routimove.git
 cd routimove
-2️⃣ Install dependencies
-bash
-Copier le code
+```
+### 2️⃣ Install dependencies
+```bash
 npm install
-3️⃣ Run the development server
-bash
-Copier le code
+```
+### 3️⃣ Run the development server
+```bash
 npm run dev
-👉 Open http://localhost:3000 in your browser.
+```
+👉 Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-🛠️ Tech Stack
-Next.js 14 – React Framework
+---
 
-React 18 – UI Library
+## 🛠️ Tech Stack
+- **Next.js 14** – React Framework  
+- **React 18** – UI Library  
+- **Tailwind CSS** – Styling Framework  
+- **Lucide React** – Beautiful SVG Icons  
 
-Tailwind CSS – Styling Framework
+---
 
-Lucide React – Beautiful SVG Icons
-
-📦 Deployment
-You can deploy the project easily with Vercel (recommended):
-
-bash
-Copier le code
+## 📦 Deployment
+You can deploy the project easily with **Vercel (recommended)**:
+```bash
 npm run build
-Then connect your GitHub repo to Vercel → it will auto-deploy 🚀.
+```
+Then connect your GitHub repo to [Vercel](https://vercel.com/) → it will auto-deploy 🚀.
 
-🤝 Contributing
-Fork the repository
+---
 
-Create your feature branch (git checkout -b feature/amazing-feature)
+## 🤝 Contributing
+1. Fork the repository  
+2. Create your feature branch (`git checkout -b feature/amazing-feature`)  
+3. Commit your changes (`git commit -m 'Add amazing feature'`)  
+4. Push to the branch (`git push origin feature/amazing-feature`)  
+5. Open a Pull Request  
 
-Commit your changes (git commit -m 'Add amazing feature')
+---
 
-Push to the branch (git push origin feature/amazing-feature)
+## 📜 License
+Distributed under the **MIT License**. See [LICENSE](LICENSE) for more information.
 
-Open a Pull Request
+---
 
-📜 License
-Distributed under the MIT License. See LICENSE for more information.
-
-👩‍💻 Author
-Made with ❤️ by Ahlam Ghribi
-
-yaml
-Copier le code
+## 👩‍💻 Author
+Made with ❤️ by **Ahlam Ghribi**
